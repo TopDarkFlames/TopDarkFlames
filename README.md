@@ -80,9 +80,9 @@ I also have experience with **HTML**, **CSS**, **JavaScript**, **React**, **Node
 
 <br><br>
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=TopDarkFlames&show_icons=true&theme=dark&title_color=DC143C&icon_color=DC143C&text_color=cccccc&bg_color=0d0d0d&border_color=2a2a2a" alt="GitHub Stats">
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TopDarkFlames&theme=dark" alt="GitHub Stats">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TopDarkFlames&layout=compact&theme=dark&title_color=DC143C&text_color=cccccc&bg_color=0d0d0d&border_color=2a2a2a" alt="Top Languages">
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TopDarkFlames&theme=dark" alt="Top Languages">
 
 </div>
 
@@ -92,7 +92,7 @@ I also have experience with **HTML**, **CSS**, **JavaScript**, **React**, **Node
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=TopDarkFlames&bg_color=0d0d0d&color=DC143C&line=DC143C&point=ffffff&area=true&area_color=2b0000&hide_border=false&border_color=2a2a2a&title_color=DC143C)
+![Activity Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TopDarkFlames&theme=dark)
 
 </div>
 
