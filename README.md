@@ -15,7 +15,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/braian-henrique-do-rosario-ribeiro-5a3a76317)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-1a1a1a?style=flat-square&logo=vercel&logoColor=c9a84c)](https://topdarkflames.github.io/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-C4161F?style=flat-square&logo=githubpages&logoColor=white)](https://topdarkflames.github.io/)
 
 </div>
 
